@@ -16,7 +16,7 @@ Mathlib is pinned to `b63493a` (the same revision as proof-lab). On Euler it was
 ## Scope
 
 - Proved: the statement above, with nearest-ness checked against every other point.
-- Not proved: rational α; when exactly two gaps occur (N = a + b); anything botanical. The page's seed head uses Vogel's model, r ∝ √k.
+- Not proved: rational α; when exactly two gaps occur (N = a + b, where a and b are the steps landing just after and just before the start); anything botanical. The page's seed head uses Vogel's model, r ∝ √k.
 
 `page/index.html` is generated from `page/template.html` with the Lean source inlined.
 

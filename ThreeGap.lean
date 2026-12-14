@@ -3,7 +3,7 @@
 
 Place the points `0, α, 2α, …, (N-1)α` on a circle of circumference 1.
 However many points you place, the gaps between neighbours take at most
-three lengths, and the largest is the sum of the other two.
+three lengths; when there are three, the largest is the sum of the other two.
 
 A sunflower places its seeds this way, with `α` the golden angle.
 
